@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Formulaire d'ajout d'étudiant{% endblock %}
+
+{% block body %}
+    <h1 class="text-primary">Ajouter un nouvel étudiant</h1>
+    {{ form_start(form) }}
+        {{ form_row(form.firstname) }}
+        {{ form_row(form.lastname) }}
+        {{ form_row(form.email) }}
+        {{ form_row(form.birthDate) }}
+        {{ form_row(form.classroom) }}
+        {{ form_row(form.submit) }}
+    {{ form_end(form) }}
+    {{ form_errors(form) }}
+{% endblock %}
