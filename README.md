@@ -16,8 +16,6 @@ Application web développée avec **Symfony** permettant la gestion des étudian
 - Afficher la liste des étudiants
 - Rechercher un étudiant
 
-*(À compléter/ajuster selon les fonctionnalités réelles de ton projet)*
-
 ## 🛠️ Technologies utilisées
 
 - **Symfony** (Framework PHP)
@@ -25,7 +23,7 @@ Application web développée avec **Symfony** permettant la gestion des étudian
 - **Doctrine ORM**
 - **Twig** (moteur de templates)
 - **MySQL / MariaDB** (base de données)
-- **Bootstrap** *(si utilisé pour le style, sinon à retirer)*
+- **Bootstrap**
 
 ## 📦 Installation
 
